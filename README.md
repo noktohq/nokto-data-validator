@@ -1,12 +1,10 @@
 # nokto-data-validator
 
-**Instructions and documents that AI agents rely on lose a section or a field without anyone noticing. This finds the gap before the library is used.**
+**Documents lose fields without anyone noticing. This finds the gaps.**
 
 [![CI](https://github.com/noktohq/nokto-data-validator/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/noktohq/nokto-data-validator/actions/workflows/ci.yml) · [MIT](LICENSE)
 
-Checks Markdown files against a schema you declare: required fields, sections and variable placeholders. Ships with Nokto's own prompt-library schema (Norwegian `ID`/`NAVN`/`STYRKE`/`BRUK`/`REGLER` format). No runtime dependencies.
-
-17 tests.
+Checks Markdown files against a schema you declare. Ships with Nokto's own prompt-library schema.
 
 ## Installation
 
@@ -93,6 +91,4 @@ pytest tests/ -v
 
 ## Need this in your business?
 
-Built by [Edin Nokto](https://github.com/noktohq), Founder | Systems Architect & AI Engineer.
-
-**[Tell me what you want to automate →](https://nokto.no/en/kontakt/?fra=github-data-validator#kontaktForm)** Reply within one business day. Fixed price before I start.
+**[Tell me what you want to automate →](https://nokto.no/en/kontakt/?fra=github-data-validator#kontaktForm)**
