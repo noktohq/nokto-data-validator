@@ -11,6 +11,9 @@ waiting: []
 blockers: []
 decisions_needed: []
 done:
+  - what: README med problemet først og kontaktlenke
+    at: '2026-12-28'
+    evidence: README.md
   - what: 'fix(ci): requirements.txt slik at pytest installeres'
     at: '2026-07-29'
     evidence: commit 2de936f

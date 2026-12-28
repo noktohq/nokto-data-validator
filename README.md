@@ -1,6 +1,12 @@
 # nokto-data-validator
 
-Structured-document validator for Markdown libraries, with a generic `Schema` API. Ships with Nokto's own default prompt-library schema (Norwegian `ID`/`NAVN`/`STYRKE`/`BRUK`/`REGLER`-format) — validates files against declared schemas, checking required fields, sections, and variable placeholders.
+**Instructions and documents that AI agents rely on lose a section or a field without anyone noticing. This finds the gap before the library is used.**
+
+[![CI](https://github.com/noktohq/nokto-data-validator/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/noktohq/nokto-data-validator/actions/workflows/ci.yml) · [MIT](LICENSE)
+
+Checks Markdown files against a schema you declare: required fields, sections and variable placeholders. Ships with Nokto's own prompt-library schema (Norwegian `ID`/`NAVN`/`STYRKE`/`BRUK`/`REGLER` format). No runtime dependencies.
+
+17 tests.
 
 ## Installation
 
@@ -80,3 +86,13 @@ result = validate_file(path, schema=schema)
 pytest tests/ -v
 ```
 
+## Known limitations
+
+- Checks structure, not whether the content is true.
+- Inferring the schema from content is legacy behaviour and gives a warning. Choose the schema explicitly.
+
+## Need this in your business?
+
+Built by [Edin Nokto](https://github.com/noktohq), Founder | Systems Architect & AI Engineer.
+
+**[Tell me what you want to automate →](https://nokto.no/en/kontakt/?fra=github-data-validator#kontaktForm)** Reply within one business day. Fixed price before I start.
